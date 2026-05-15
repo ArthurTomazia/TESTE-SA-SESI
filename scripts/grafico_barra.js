@@ -14,7 +14,9 @@
             '#4BC0C0',
             '#3bbe51'
           ],
-        borderWidth: 1
+          
+          borderColor: '#fff',
+          borderWidth: 1
       }]
     },
     options: {

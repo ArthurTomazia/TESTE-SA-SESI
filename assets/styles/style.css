@@ -247,7 +247,6 @@ body {
   width: 100vh;
   height: 100vh;
   background-color: var(--cor-fundo);
-  
 }
 
 .caixinha1{
@@ -256,6 +255,7 @@ body {
   width: 90%;
   margin: 5%;
   border-radius: 15px;
+  border: solid rgb(32, 32, 32);
 }
 
 .caixinha2{
@@ -265,6 +265,7 @@ body {
   width: 60%;
   margin: 5% 3%;
   border-radius: 15px;
+  border: solid rgb(32, 32, 32);
 }
 
 .caixinha3{
@@ -273,6 +274,7 @@ body {
   width: 100%;
   margin: 0;
   border-radius: 15px;
+  border: solid rgb(32, 32, 32);
 }
 
 .botao_tabela{
@@ -288,10 +290,24 @@ body {
   border: none;
 }
 
+.botao_tabela:hover{
+  position: absolute;
+  top: 16%;
+  left: 79.5%;
+  width: 3%;
+  height: 6%;
+  border-radius: 50%;
+  background-color: rgb(95, 95, 95);
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  transition: .3s;
+}
+
 .ponteiro{
   position: absolute;
-  top: -18%;
-  left: 22%;
+  top: -15%;
+  left: 18%;
   color: var(--cor-fundo);
   cursor: pointer;
   text-decoration: none;
@@ -305,13 +321,15 @@ body {
 
 .grafico_barra{
   width: 100%;
-  height: 100%;
+  height: 90%;
   margin: 3%;
 }
 
 .grafico_circulo{
-  width: 70%;
-  height: 100%;
+  position: fixed;
+  top: 17%;
+  width: 50%;
+  height: 80%;
   margin: 3%;
 
 }
@@ -329,9 +347,37 @@ body {
   font-size: large;
 }
 
+ .calendario {
+  height: 100%;
+      background: var(--cor-fundo);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px var(--cor-texto);
+    }
 
+    .mes {
+      text-align: left;
+      font-size: 24px;
+      margin: -2% 0 0 0;
+      font-weight: bold;
+    }
 
+ th, td {
+      width: 70px;
+      height: 30px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
 
+    th {
+      background: #4a90e2;
+      color: white;
+    }
+
+    td:hover {
+      background: #e3f2fd;
+      cursor: pointer;
+    }
 
 
 

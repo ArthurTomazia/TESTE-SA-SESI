@@ -22,12 +22,9 @@
         responsive: true,
         plugins: {
           legend: {
-            position: 'top'
+            position: 'right'
           },
-          title: {
-            display: true,
-            text: 'Gráfico de pizza'
-          }
+          
         }
       }
     });
