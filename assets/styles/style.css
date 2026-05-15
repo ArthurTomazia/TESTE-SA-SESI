@@ -1,0 +1,437 @@
+:root {
+  --cor-fundo: #f5f5f5;
+  --cor-fundo-2: #9D9D9D;
+  --cor-texto: #000000;
+  --cor-erro: #ff0000;
+  --cor-sucesso: #00ff4c;
+}
+
+* {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: 97%;
+}
+
+#bodyLogin.bg-light {
+  background-color: var(--cor-fundo);
+}
+
+#bodyLogin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5%;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo);
+}
+
+body {
+  background-color: var(--cor-fundo);
+}
+
+.mainm {
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;  
+
+}
+
+.caixa-p {
+  margin-top: 6%;
+  display: flex;
+  width: 30%;
+  height: 100%;
+  padding: 3%;
+  gap: 1%;
+  background-color: var(--cor-fundo-2);
+}
+
+#mainLogin {
+  padding: 3%;
+  gap: 1%;
+  border-radius: 5%;
+  box-shadow: 10px 10px 15px rgba(19, 20, 55, 0.3);
+  background-color: var(--cor-fundo-2);
+}
+
+#formLogin {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+#formLogin input {
+  padding: 5px;
+  border: solid var(--cor-texto);
+}
+
+#formLogin button {
+  border: solid var(--cor-texto);
+}
+
+#formLogin button:hover {
+  background-color: var(--cor-texto);
+}
+
+.toggle {
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+  color: var(--cor-texto);
+}
+
+.erro {
+  color: var(--cor-erro);
+  font-size: 12px;
+  text-align: center;
+}
+
+.sucesso {
+  color: var(--cor-sucesso);
+  font-size: 12px;
+  text-align: center;
+}
+
+#bodySensor {
+   display: flex;
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh;  
+
+
+}
+
+.table {
+    width: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 5px 5px 10px #888888;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*   Arthur    */
+
+.navbar-principal {
+  text-align: center;
+  background-color: rgb(45, 45, 46);
+  width: 100%;
+  height: 8.8%; 
+  position: fixed;
+  top: 0;
+}
+
+.menu-lateral {
+  width: 44px; 
+  height: 100%;
+  background-color: rgb(45, 45, 46);
+  padding: 8px; 
+  box-shadow: 2.4px 0 0 rgb(24, 24, 73); 
+  overflow: hidden;
+  position: fixed;
+  top: 8.8%; 
+  left: 0;
+  transition: .2s;
+  z-index: 10;
+}
+
+.menu-lateral:hover {
+  width: 240px; 
+  transition: .2s;
+  z-index: 10;
+}
+
+.text-icon {
+  align-items: center;
+  color: white;
+  margin: 7.2% 0.8%; 
+  font-size: 200%;
+  display: flex;
+  transition: .2S;
+  cursor: pointer;
+  
+}
+
+.text-icon:hover {
+  margin-left: 1.6%; 
+  margin: 3.2% 0.8%;
+  font-size: 256%; 
+  transition: .2S;
+  cursor: pointer;
+}
+
+.text-icon:active {
+  margin-left: 1.6%; 
+  margin: 3.2% 0.8%; 
+  font-size: 256%; 
+  transition: .2S;
+  cursor: pointer;
+}
+
+.icon {
+  margin-left: -2.4%; 
+  padding-right: 2.4%;
+}
+
+.text {
+  padding: 6.4%; 
+}
+
+.botao {
+  text-decoration: none;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  margin-top: -0.3%;
+  height: 110%; 
+}
+
+.flexbox{
+ 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh;  
+}
+
+.caixa{
+  padding: 3% 2%;
+  width: 50%;
+  height: 100%;
+  background-color: var(--cor-fundo);
+}
+
+.caixa_tabela{
+  position: fixed;
+  left: 35%;
+  top: 15%;
+  width: 100vh;
+  height: 100vh;
+  background-color: var(--cor-fundo);
+  
+}
+
+.caixinha1{
+  background-color: var(--cor-fundo-2);
+  height: 45%;
+  width: 90%;
+  margin: 5%;
+  border-radius: 15px;
+}
+
+.caixinha2{
+  padding: 1% 0 0 2%;
+   background-color: var(--cor-fundo-2);
+  height: 18%;
+  width: 60%;
+  margin: 5% 3%;
+  border-radius: 15px;
+}
+
+.caixinha3{
+   background-color: var(--cor-fundo-2);
+  height: 72%;
+  width: 100%;
+  margin: 0;
+  border-radius: 15px;
+}
+
+.botao_tabela{
+  position: absolute;
+  top: 16%;
+  left: 79.5%;
+  width: 3%;
+  height: 6%;
+  border-radius: 50%;
+  background-color: rgb(65, 65, 65);
+  text-align: center;
+  text-decoration: none;
+  border: none;
+}
+
+.ponteiro{
+  position: absolute;
+  top: -18%;
+  left: 22%;
+  color: var(--cor-fundo);
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  background-color: transparent;
+  font-size: xx-large;
+}
+
+
+
+
+.grafico_barra{
+  width: 100%;
+  height: 100%;
+  margin: 3%;
+}
+
+.grafico_circulo{
+  width: 70%;
+  height: 100%;
+  margin: 3%;
+
+}
+
+
+
+
+.flex{
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.text-home{
+  font-size: large;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.body1 {
+  margin: 0;
+  background-color: #f9f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.mapa {
+    height: 100vh;              
+    display: flex;
+    justify-content: center;    
+    align-items: center;       
+    
+}
+
+
+a {
+  text-decoration: none;
+}
